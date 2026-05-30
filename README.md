@@ -17,7 +17,7 @@ A-W/
 
 ## Modules
 
-### 🔴 epidemic-detection · `Alwarid`
+###  epidemic-detection · `Alwarid`
 
 Système de détection d'anomalies épidémiologiques intégré à la plateforme hospitalière Alwarid.  
 Détecte les signaux faibles d'épidémies à partir des données de consultations et d'admissions hospitalières.
@@ -26,7 +26,7 @@ Détecte les signaux faibles d'épidémies à partir des données de consultatio
 
 ---
 
-### 🧠 anchor-cogtab · `WassIA`
+###  anchor-cogtab · `WassIA`
 
 Pipeline de scoring du risque Alzheimer à partir de 32 variables cliniques et comportementales.  
 Retourne une probabilité de risque (0–1), un niveau d'alerte lisible, et les facteurs contributifs expliqués via SHAP.
